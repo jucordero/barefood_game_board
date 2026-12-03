@@ -1,0 +1,11 @@
+[server]
+
+runOnSave = true
+
+[theme.light]
+backgroundColor = "#fff0cd"
+# secondaryBackgroundColor = "#c5ad76"
+
+[theme.dark]
+backgroundColor = "#525252"
+secondaryBackgroundColor = "#41464b"

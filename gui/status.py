@@ -5,8 +5,8 @@ def status_menu(location="sidebar"):
 
     with st.bottom_container if location == "bottom" else st.sidebar:
         sh_names = {
-            "Finance":(0,5),
-            "Government":(4,1),
+            "Finance":(4,1),
+            "Government":(0,5),
             "Agri-tech & Bio-tech":(1,1),
             "Food production":(2,2),
             "Food distribution":(2,2),
